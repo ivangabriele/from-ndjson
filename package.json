@@ -19,7 +19,7 @@
     "codecov": "3.8.3",
     "eslint-plugin-jest": "27.2.3",
     "husky": "8.0.3",
-    "jest": "29.6.1"
+    "jest": "30.0.5"
   },
   "author": {
     "name": "Ivan Gabriele",
